@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="252" viewBox="0 0 900 252" role="img">
+<style>.sq{transform-box:fill-box;transform-origin:center;animation:pop .45s both}@keyframes pop{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}.fade{animation:fade .7s both}@keyframes fade{from{opacity:0}to{opacity:1}}text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}</style>
+<rect width="900" height="252" rx="14" fill="#ffffff"/>
+<rect x="1" y="1" width="898" height="250" rx="13" fill="none" stroke="#d0d7de"/>
+<rect class="sq" x="36" y="30" width="11" height="11" rx="2" fill="#991b1b" style="animation-delay:0.00s"/>
+<rect class="sq" x="54" y="30" width="11" height="11" rx="2" fill="#dc2626" style="animation-delay:0.08s"/>
+<rect class="sq" x="72" y="30" width="11" height="11" rx="2" fill="#f87171" style="animation-delay:0.16s"/>
+<text class="fade" x="100" y="41" font-size="20" fill="#1f2328" font-weight="bold" text-anchor="start" style="animation-delay:0.15s">$ cat stack.txt</text>
+<text class="fade" x="36" y="102" font-size="16" fill="#656d76" font-weight="bold" text-anchor="start" style="animation-delay:0.20s">languages</text>
+<rect class="fade" x="150" y="76" width="94" height="36" rx="8" fill="#f6f8fa" stroke="#d0d7de" style="animation-delay:0.30s"/>
+<rect class="sq" x="161" y="90" width="11" height="11" rx="2" fill="#991b1b" style="animation-delay:0.35s"/>
+<text class="fade" x="180" y="102" font-size="16" fill="#1f2328" font-weight="normal" text-anchor="start" style="animation-delay:0.40s">Python</text>
+<rect class="fade" x="258" y="76" width="74" height="36" rx="8" fill="#f6f8fa" stroke="#d0d7de" style="animation-delay:0.39s"/>
+<rect class="sq" x="269" y="90" width="11" height="11" rx="2" fill="#dc2626" style="animation-delay:0.44s"/>
+<text class="fade" x="288" y="102" font-size="16" fill="#1f2328" font-weight="normal" text-anchor="start" style="animation-delay:0.49s">Java</text>
+<rect class="fade" x="346" y="76" width="134" height="36" rx="8" fill="#f6f8fa" stroke="#d0d7de" style="animation-delay:0.48s"/>
+<rect class="sq" x="357" y="90" width="11" height="11" rx="2" fill="#f87171" style="animation-delay:0.53s"/>
+<text class="fade" x="376" y="102" font-size="16" fill="#1f2328" font-weight="normal" text-anchor="start" style="animation-delay:0.58s">JavaScript</text>
+<rect class="fade" x="494" y="76" width="94" height="36" rx="8" fill="#f6f8fa" stroke="#d0d7de" style="animation-delay:0.57s"/>
+<rect class="sq" x="505" y="90" width="11" height="11" rx="2" fill="#991b1b" style="animation-delay:0.62s"/>
+<text class="fade" x="524" y="102" font-size="16" fill="#1f2328" font-weight="normal" text-anchor="start" style="animation-delay:0.67s">Kotlin</text>
+<rect class="fade" x="602" y="76" width="74" height="36" rx="8" fill="#f6f8fa" stroke="#d0d7de" style="animation-delay:0.66s"/>
+<rect class="sq" x="613" y="90" width="11" height="11" rx="2" fill="#dc2626" style="animation-delay:0.71s"/>
+<text class="fade" x="632" y="102" font-size="16" fill="#1f2328" font-weight="normal" text-anchor="start" style="animation-delay:0.76s">HTML</text>
+<rect class="fade" x="690" y="76" width="64" height="36" rx="8" fill="#f6f8fa" stroke="#d0d7de" style="animation-delay:0.75s"/>
+<rect class="sq" x="701" y="90" width="11" height="11" rx="2" fill="#f87171" style="animation-delay:0.80s"/>
+<text class="fade" x="720" y="102" font-size="16" fill="#1f2328" font-weight="normal" text-anchor="start" style="animation-delay:0.85s">CSS</text>
+<text class="fade" x="36" y="158" font-size="16" fill="#656d76" font-weight="bold" text-anchor="start" style="animation-delay:0.45s">backend  </text>
+<rect class="fade" x="150" y="132" width="104" height="36" rx="8" fill="#f6f8fa" stroke="#d0d7de" style="animation-delay:0.55s"/>
+<rect class="sq" x="161" y="146" width="11" height="11" rx="2" fill="#991b1b" style="animation-delay:0.60s"/>
+<text class="fade" x="180" y="158" font-size="16" fill="#1f2328" font-weight="normal" text-anchor="start" style="animation-delay:0.65s">FastAPI</text>
+<rect class="fade" x="268" y="132" width="84" height="36" rx="8" fill="#f6f8fa" stroke="#d0d7de" style="animation-delay:0.64s"/>
+<rect class="sq" x="279" y="146" width="11" height="11" rx="2" fill="#dc2626" style="animation-delay:0.69s"/>
+<text class="fade" x="298" y="158" font-size="16" fill="#1f2328" font-weight="normal" text-anchor="start" style="animation-delay:0.74s">Flask</text>
+<rect class="fade" x="366" y="132" width="94" height="36" rx="8" fill="#f6f8fa" stroke="#d0d7de" style="animation-delay:0.73s"/>
+<rect class="sq" x="377" y="146" width="11" height="11" rx="2" fill="#f87171" style="animation-delay:0.78s"/>
+<text class="fade" x="396" y="158" font-size="16" fill="#1f2328" font-weight="normal" text-anchor="start" style="animation-delay:0.83s">SQLite</text>
+<text class="fade" x="36" y="214" font-size="16" fill="#656d76" font-weight="bold" text-anchor="start" style="animation-delay:0.70s">also     </text>
+<rect class="fade" x="150" y="188" width="104" height="36" rx="8" fill="#f6f8fa" stroke="#d0d7de" style="animation-delay:0.80s"/>
+<rect class="sq" x="161" y="202" width="11" height="11" rx="2" fill="#991b1b" style="animation-delay:0.85s"/>
+<text class="fade" x="180" y="214" font-size="16" fill="#1f2328" font-weight="normal" text-anchor="start" style="animation-delay:0.90s">Android</text>
+<rect class="fade" x="268" y="188" width="144" height="36" rx="8" fill="#f6f8fa" stroke="#d0d7de" style="animation-delay:0.89s"/>
+<rect class="sq" x="279" y="202" width="11" height="11" rx="2" fill="#dc2626" style="animation-delay:0.94s"/>
+<text class="fade" x="298" y="214" font-size="16" fill="#1f2328" font-weight="normal" text-anchor="start" style="animation-delay:0.99s">Apps Script</text>
+<rect class="fade" x="426" y="188" width="64" height="36" rx="8" fill="#f6f8fa" stroke="#d0d7de" style="animation-delay:0.98s"/>
+<rect class="sq" x="437" y="202" width="11" height="11" rx="2" fill="#f87171" style="animation-delay:1.03s"/>
+<text class="fade" x="456" y="214" font-size="16" fill="#1f2328" font-weight="normal" text-anchor="start" style="animation-delay:1.08s">Git</text>
+<rect class="fade" x="504" y="188" width="94" height="36" rx="8" fill="#f6f8fa" stroke="#d0d7de" style="animation-delay:1.07s"/>
+<rect class="sq" x="515" y="202" width="11" height="11" rx="2" fill="#991b1b" style="animation-delay:1.12s"/>
+<text class="fade" x="534" y="214" font-size="16" fill="#1f2328" font-weight="normal" text-anchor="start" style="animation-delay:1.17s">GitHub</text>
+<text class="fade" x="36" y="238" font-size="13" fill="#656d76" font-weight="normal" text-anchor="start" style="animation-delay:1.40s">// from public repos on github.com/kpm1598</text>
+</svg>

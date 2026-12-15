@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="252" viewBox="0 0 900 252" role="img">
+<style>.sq{transform-box:fill-box;transform-origin:center;animation:pop .45s both}@keyframes pop{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}.fade{animation:fade .7s both}@keyframes fade{from{opacity:0}to{opacity:1}}text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}</style>
+<rect width="900" height="252" rx="14" fill="#ffffff"/>
+<rect x="1" y="1" width="898" height="250" rx="13" fill="none" stroke="#d0d7de"/>
+<rect class="sq" x="36" y="30" width="11" height="11" rx="2" fill="#991b1b" style="animation-delay:0.00s"/>
+<rect class="sq" x="54" y="30" width="11" height="11" rx="2" fill="#dc2626" style="animation-delay:0.08s"/>
+<rect class="sq" x="72" y="30" width="11" height="11" rx="2" fill="#f87171" style="animation-delay:0.16s"/>
+<text class="fade" x="100" y="41" font-size="20" fill="#1f2328" font-weight="bold" text-anchor="start" style="animation-delay:0.15s">$ gh languages --public-repos</text>
+<rect class="fade" x="36.0" y="76" width="264.3" height="30" rx="6" fill="#f87171" style="animation-delay:0.25s"/>
+<rect class="fade" x="303.3" y="76" width="228.5" height="30" rx="6" fill="#dc2626" style="animation-delay:0.38s"/>
+<rect class="fade" x="534.9" y="76" width="173.6" height="30" rx="6" fill="#991b1b" style="animation-delay:0.51s"/>
+<rect class="fade" x="711.5" y="76" width="68.9" height="30" rx="6" fill="#7f1d1d" style="animation-delay:0.64s"/>
+<rect class="fade" x="783.5" y="76" width="65.8" height="30" rx="6" fill="#fca5a5" style="animation-delay:0.77s"/>
+<rect class="fade" x="852.3" y="76" width="7.8" height="30" rx="6" fill="#b91c1c" style="animation-delay:0.90s"/>
+<rect class="fade" x="863.1" y="76" width="2.0" height="30" rx="6" fill="#450a0a" style="animation-delay:1.03s"/>
+<rect class="sq" x="36" y="135" width="13" height="13" rx="3" fill="#f87171" style="animation-delay:0.60s"/>
+<text class="fade" x="60" y="148" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="start" style="animation-delay:0.65s">JavaScript 32.3%</text>
+<rect class="sq" x="248" y="135" width="13" height="13" rx="3" fill="#dc2626" style="animation-delay:0.70s"/>
+<text class="fade" x="272" y="148" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="start" style="animation-delay:0.75s">HTML 28.0%</text>
+<rect class="sq" x="460" y="135" width="13" height="13" rx="3" fill="#991b1b" style="animation-delay:0.80s"/>
+<text class="fade" x="484" y="148" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="start" style="animation-delay:0.85s">Python 21.3%</text>
+<rect class="sq" x="672" y="135" width="13" height="13" rx="3" fill="#7f1d1d" style="animation-delay:0.90s"/>
+<text class="fade" x="696" y="148" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="start" style="animation-delay:0.95s">CSS 8.7%</text>
+<rect class="sq" x="36" y="179" width="13" height="13" rx="3" fill="#fca5a5" style="animation-delay:1.00s"/>
+<text class="fade" x="60" y="192" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="start" style="animation-delay:1.05s">Kotlin 8.3%</text>
+<rect class="sq" x="248" y="179" width="13" height="13" rx="3" fill="#b91c1c" style="animation-delay:1.10s"/>
+<text class="fade" x="272" y="192" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="start" style="animation-delay:1.15s">Java 1.3%</text>
+<rect class="sq" x="460" y="179" width="13" height="13" rx="3" fill="#450a0a" style="animation-delay:1.20s"/>
+<text class="fade" x="484" y="192" font-size="16" fill="#1f2328" font-weight="bold" text-anchor="start" style="animation-delay:1.25s">Other 0.1%</text>
+<text class="fade" x="36" y="236" font-size="13" fill="#656d76" font-weight="normal" text-anchor="start" style="animation-delay:1.50s">// byte-weighted across all public owned repos (GitHub languages API)</text>
+</svg>

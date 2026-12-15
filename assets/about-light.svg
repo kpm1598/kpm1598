@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="286" viewBox="0 0 900 286" role="img">
+<style>.sq{transform-box:fill-box;transform-origin:center;animation:pop .45s both}@keyframes pop{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}.fade{animation:fade .7s both}@keyframes fade{from{opacity:0}to{opacity:1}}text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}</style>
+<rect width="900" height="286" rx="14" fill="#ffffff"/>
+<rect x="1" y="1" width="898" height="284" rx="13" fill="none" stroke="#d0d7de"/>
+<rect class="sq" x="36" y="30" width="11" height="11" rx="2" fill="#991b1b" style="animation-delay:0.00s"/>
+<rect class="sq" x="54" y="30" width="11" height="11" rx="2" fill="#dc2626" style="animation-delay:0.08s"/>
+<rect class="sq" x="72" y="30" width="11" height="11" rx="2" fill="#f87171" style="animation-delay:0.16s"/>
+<text class="fade" x="100" y="41" font-size="20" fill="#1f2328" font-weight="bold" text-anchor="start" style="animation-delay:0.15s">$ git log --oneline kasim</text>
+<rect class="sq" x="52" y="79" width="13" height="13" rx="3" fill="#991b1b" style="animation-delay:0.20s"/>
+<rect x="57" y="94" width="3" height="26" fill="#d0d7de"/>
+<text class="fade" x="84" y="92" font-size="17" fill="#b91c1c" font-weight="bold" text-anchor="start" style="animation-delay:0.30s">2023</text>
+<text class="fade" x="150" y="92" font-size="17" fill="#1f2328" font-weight="normal" text-anchor="start" style="animation-delay:0.35s">joined GitHub - Bengaluru, India</text>
+<rect class="sq" x="52" y="119" width="13" height="13" rx="3" fill="#dc2626" style="animation-delay:0.38s"/>
+<rect x="57" y="134" width="3" height="26" fill="#d0d7de"/>
+<text class="fade" x="84" y="132" font-size="17" fill="#b91c1c" font-weight="bold" text-anchor="start" style="animation-delay:0.48s">2026</text>
+<text class="fade" x="150" y="132" font-size="17" fill="#1f2328" font-weight="normal" text-anchor="start" style="animation-delay:0.53s">LabhSetu with Team Tech Vedas (Aarambh hackathon)</text>
+<rect class="sq" x="52" y="159" width="13" height="13" rx="3" fill="#f87171" style="animation-delay:0.56s"/>
+<rect x="57" y="174" width="3" height="26" fill="#d0d7de"/>
+<text class="fade" x="84" y="172" font-size="17" fill="#b91c1c" font-weight="bold" text-anchor="start" style="animation-delay:0.66s">2026</text>
+<text class="fade" x="150" y="172" font-size="17" fill="#1f2328" font-weight="normal" text-anchor="start" style="animation-delay:0.71s">NASA Space Apps - Team BlackCat, BLACKCAT fire intelligence</text>
+<rect class="sq" x="52" y="199" width="13" height="13" rx="3" fill="#991b1b" style="animation-delay:0.74s"/>
+<rect x="57" y="214" width="3" height="26" fill="#d0d7de"/>
+<text class="fade" x="84" y="212" font-size="17" fill="#b91c1c" font-weight="bold" text-anchor="start" style="animation-delay:0.84s">2026</text>
+<text class="fade" x="150" y="212" font-size="17" fill="#1f2328" font-weight="normal" text-anchor="start" style="animation-delay:0.89s">SkillTrack at AMC HackAttack - workforce planning MVP</text>
+<rect class="sq" x="52" y="239" width="13" height="13" rx="3" fill="#dc2626" style="animation-delay:0.92s"/>
+<text class="fade" x="84" y="252" font-size="17" fill="#b91c1c" font-weight="bold" text-anchor="start" style="animation-delay:1.02s">now </text>
+<text class="fade" x="150" y="252" font-size="17" fill="#1f2328" font-weight="normal" text-anchor="start" style="animation-delay:1.07s">DSU student building AI tools &amp; Android apps</text>
+</svg>

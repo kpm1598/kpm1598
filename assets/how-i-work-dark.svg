@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340" role="img">
+<style>.sq{transform-box:fill-box;transform-origin:center;animation:pop .45s both}@keyframes pop{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:scale(1)}}.fade{animation:fade .7s both}@keyframes fade{from{opacity:0}to{opacity:1}}text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}</style>
+<rect width="900" height="340" rx="14" fill="#0d1117"/>
+<rect x="1" y="1" width="898" height="338" rx="13" fill="none" stroke="#30363d"/>
+<rect class="sq" x="36" y="30" width="11" height="11" rx="2" fill="#f87171" style="animation-delay:0.00s"/>
+<rect class="sq" x="54" y="30" width="11" height="11" rx="2" fill="#dc2626" style="animation-delay:0.08s"/>
+<rect class="sq" x="72" y="30" width="11" height="11" rx="2" fill="#7f1d1d" style="animation-delay:0.16s"/>
+<text class="fade" x="100" y="41" font-size="20" fill="#e6edf3" font-weight="bold" text-anchor="start" style="animation-delay:0.15s">$ cat how-i-work.txt</text>
+<rect class="fade" x="36" y="66" width="198" height="150" rx="12" fill="#161b22" stroke="#30363d" style="animation-delay:0.20s"/>
+<rect class="sq" x="50" y="84" width="11" height="11" rx="2" fill="#2a1215" style="animation-delay:0.30s"/>
+<rect class="sq" x="66" y="84" width="11" height="11" rx="2" fill="#450a0a" style="animation-delay:0.35s"/>
+<rect class="sq" x="82" y="84" width="11" height="11" rx="2" fill="#7f1d1d" style="animation-delay:0.40s"/>
+<rect class="sq" x="98" y="84" width="11" height="11" rx="2" fill="#dc2626" style="animation-delay:0.45s"/>
+<rect class="sq" x="114" y="84" width="11" height="11" rx="2" fill="#f87171" style="animation-delay:0.50s"/>
+<text class="fade" x="50" y="128" font-size="26" fill="#ff7b72" font-weight="bold" text-anchor="start" style="animation-delay:0.40s">01</text>
+<text class="fade" x="98" y="116" font-size="16" fill="#e6edf3" font-weight="bold" text-anchor="start" style="animation-delay:0.45s">Find a real</text>
+<text class="fade" x="98" y="138" font-size="16" fill="#e6edf3" font-weight="bold" text-anchor="start" style="animation-delay:0.53s">problem</text>
+<text class="fade" x="50" y="166" font-size="14" fill="#8b949e" font-weight="normal" text-anchor="start" style="animation-delay:0.55s">Start from a pain</text>
+<text class="fade" x="50" y="186" font-size="14" fill="#8b949e" font-weight="normal" text-anchor="start" style="animation-delay:0.63s">people actually</text>
+<text class="fade" x="50" y="206" font-size="14" fill="#8b949e" font-weight="normal" text-anchor="start" style="animation-delay:0.71s">have, not a demo.</text>
+<rect class="sq" x="236" y="132" width="8" height="8" rx="2" fill="#dc2626" style="animation-delay:0.65s"/>
+<rect class="fade" x="246" y="66" width="198" height="150" rx="12" fill="#161b22" stroke="#30363d" style="animation-delay:0.36s"/>
+<rect class="sq" x="260" y="84" width="11" height="11" rx="2" fill="#2a1215" style="animation-delay:0.46s"/>
+<rect class="sq" x="276" y="84" width="11" height="11" rx="2" fill="#450a0a" style="animation-delay:0.51s"/>
+<rect class="sq" x="292" y="84" width="11" height="11" rx="2" fill="#7f1d1d" style="animation-delay:0.56s"/>
+<rect class="sq" x="308" y="84" width="11" height="11" rx="2" fill="#dc2626" style="animation-delay:0.61s"/>
+<rect class="sq" x="324" y="84" width="11" height="11" rx="2" fill="#f87171" style="animation-delay:0.66s"/>
+<text class="fade" x="260" y="128" font-size="26" fill="#ff7b72" font-weight="bold" text-anchor="start" style="animation-delay:0.56s">02</text>
+<text class="fade" x="308" y="116" font-size="16" fill="#e6edf3" font-weight="bold" text-anchor="start" style="animation-delay:0.61s">Build the MVP</text>
+<text class="fade" x="308" y="138" font-size="16" fill="#e6edf3" font-weight="bold" text-anchor="start" style="animation-delay:0.69s">fast</text>
+<text class="fade" x="260" y="166" font-size="14" fill="#8b949e" font-weight="normal" text-anchor="start" style="animation-delay:0.71s">Smallest useful</text>
+<text class="fade" x="260" y="186" font-size="14" fill="#8b949e" font-weight="normal" text-anchor="start" style="animation-delay:0.79s">version first,</text>
+<text class="fade" x="260" y="206" font-size="14" fill="#8b949e" font-weight="normal" text-anchor="start" style="animation-delay:0.87s">then grow it.</text>
+<rect class="sq" x="446" y="132" width="8" height="8" rx="2" fill="#dc2626" style="animation-delay:0.81s"/>
+<rect class="fade" x="456" y="66" width="198" height="150" rx="12" fill="#161b22" stroke="#30363d" style="animation-delay:0.52s"/>
+<rect class="sq" x="470" y="84" width="11" height="11" rx="2" fill="#2a1215" style="animation-delay:0.62s"/>
+<rect class="sq" x="486" y="84" width="11" height="11" rx="2" fill="#450a0a" style="animation-delay:0.67s"/>
+<rect class="sq" x="502" y="84" width="11" height="11" rx="2" fill="#7f1d1d" style="animation-delay:0.72s"/>
+<rect class="sq" x="518" y="84" width="11" height="11" rx="2" fill="#dc2626" style="animation-delay:0.77s"/>
+<rect class="sq" x="534" y="84" width="11" height="11" rx="2" fill="#f87171" style="animation-delay:0.82s"/>
+<text class="fade" x="470" y="128" font-size="26" fill="#ff7b72" font-weight="bold" text-anchor="start" style="animation-delay:0.72s">03</text>
+<text class="fade" x="518" y="116" font-size="16" fill="#e6edf3" font-weight="bold" text-anchor="start" style="animation-delay:0.77s">Test it</text>
+<text class="fade" x="518" y="138" font-size="16" fill="#e6edf3" font-weight="bold" text-anchor="start" style="animation-delay:0.85s">myself</text>
+<text class="fade" x="470" y="166" font-size="14" fill="#8b949e" font-weight="normal" text-anchor="start" style="animation-delay:0.87s">Verify it works -</text>
+<text class="fade" x="470" y="186" font-size="14" fill="#8b949e" font-weight="normal" text-anchor="start" style="animation-delay:0.95s">never trust a</text>
+<text class="fade" x="470" y="206" font-size="14" fill="#8b949e" font-weight="normal" text-anchor="start" style="animation-delay:1.03s">&quot;done&quot;.</text>
+<rect class="sq" x="656" y="132" width="8" height="8" rx="2" fill="#dc2626" style="animation-delay:0.97s"/>
+<rect class="fade" x="666" y="66" width="198" height="150" rx="12" fill="#161b22" stroke="#30363d" style="animation-delay:0.68s"/>
+<rect class="sq" x="680" y="84" width="11" height="11" rx="2" fill="#2a1215" style="animation-delay:0.78s"/>
+<rect class="sq" x="696" y="84" width="11" height="11" rx="2" fill="#450a0a" style="animation-delay:0.83s"/>
+<rect class="sq" x="712" y="84" width="11" height="11" rx="2" fill="#7f1d1d" style="animation-delay:0.88s"/>
+<rect class="sq" x="728" y="84" width="11" height="11" rx="2" fill="#dc2626" style="animation-delay:0.93s"/>
+<rect class="sq" x="744" y="84" width="11" height="11" rx="2" fill="#f87171" style="animation-delay:0.98s"/>
+<text class="fade" x="680" y="128" font-size="26" fill="#ff7b72" font-weight="bold" text-anchor="start" style="animation-delay:0.88s">04</text>
+<text class="fade" x="728" y="116" font-size="16" fill="#e6edf3" font-weight="bold" text-anchor="start" style="animation-delay:0.93s">Ship, learn,</text>
+<text class="fade" x="728" y="138" font-size="16" fill="#e6edf3" font-weight="bold" text-anchor="start" style="animation-delay:1.01s">improve</text>
+<text class="fade" x="680" y="166" font-size="14" fill="#8b949e" font-weight="normal" text-anchor="start" style="animation-delay:1.03s">Release, watch</text>
+<text class="fade" x="680" y="186" font-size="14" fill="#8b949e" font-weight="normal" text-anchor="start" style="animation-delay:1.11s">real use, fix</text>
+<text class="fade" x="680" y="206" font-size="14" fill="#8b949e" font-weight="normal" text-anchor="start" style="animation-delay:1.19s">and iterate.</text>
+<rect class="fade" x="36" y="232" width="828" height="92" rx="12" fill="#161b22" stroke="#30363d" style="animation-delay:1.0s"/>
+<rect class="sq" x="386" y="248" width="11" height="11" rx="2" fill="#dc2626" style="animation-delay:1.05s"/>
+<rect class="sq" x="402" y="248" width="11" height="11" rx="2" fill="#f87171" style="animation-delay:1.10s"/>
+<rect class="sq" x="418" y="248" width="11" height="11" rx="2" fill="#7f1d1d" style="animation-delay:1.15s"/>
+<rect class="sq" x="434" y="248" width="11" height="11" rx="2" fill="#dc2626" style="animation-delay:1.20s"/>
+<rect class="sq" x="450" y="248" width="11" height="11" rx="2" fill="#f87171" style="animation-delay:1.25s"/>
+<rect class="sq" x="466" y="248" width="11" height="11" rx="2" fill="#dc2626" style="animation-delay:1.30s"/>
+<rect class="sq" x="482" y="248" width="11" height="11" rx="2" fill="#7f1d1d" style="animation-delay:1.35s"/>
+<rect class="sq" x="498" y="248" width="11" height="11" rx="2" fill="#f87171" style="animation-delay:1.40s"/>
+<rect class="sq" x="514" y="248" width="11" height="11" rx="2" fill="#dc2626" style="animation-delay:1.45s"/>
+<text class="fade" x="450" y="292" font-size="23" fill="#e6edf3" font-weight="bold" text-anchor="middle" style="animation-delay:1.20s">&quot;Building the Future with Code &amp; AI.&quot;</text>
+<text class="fade" x="450" y="314" font-size="13" fill="#8b949e" font-weight="normal" text-anchor="middle" style="animation-delay:1.35s">- Kasim Patel</text>
+</svg>
